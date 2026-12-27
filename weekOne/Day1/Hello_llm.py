@@ -10,6 +10,7 @@ if not my_api_key:
     raise ValueError("api not found")
 client=Groq(api_key=my_api_key)
 model="openai/gpt-oss-120b"
+
 role="user"
 prompt="Do you know who is Jeon Jungkook?"
 msg={
